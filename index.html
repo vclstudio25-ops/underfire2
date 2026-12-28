@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>UNDERFIRE II – 21/01/2027 @ Valhalla Restobar</title><meta name="description" content="Show Rap Hip Hop Underground UNDERFIRE II. Mua vé 150K, nộp beat & poster, xem line-up."><base target="_blank">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0e0b0b;color:#f4eee9;font:16px/1.5 system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:16px}
+.brand{display:flex;align-items:center;justify-content:center;gap:14px;margin:6px 0 2px}
+.brand img{height:46px;width:auto;object-fit:contain}.brand span{color:#7a6a63;font-size:20px}
+h1{margin:6px 0 0;color:#ff5a2a;letter-spacing:3px;text-align:center;font-size:36px;line-height:1.1}
+.sub{text-align:center;color:#b9a79e;margin:2px 0 6px}
+nav{display:flex;gap:6px;position:sticky;top:0;z-index:5;background:#0e0b0b;padding:8px 0;border-bottom:1px solid #2a1f1b}
+nav button{flex:1;padding:10px 4px;border:1px solid #3a2a25;border-radius:8px;background:#1a1413;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+nav button.on{background:#ff5a2a;border-color:#ff5a2a;color:#160a05;font-weight:700}
+/* 2 ô chọn trong tab Thông tin: khác hẳn thanh tab phía trên */
+.pick{margin:22px 0 6px;padding:14px;border-radius:14px;background:linear-gradient(160deg,#1d1512,#120e0d);border:1px dashed #4a352d}
+.pick p{margin:0 0 10px;color:#b9a79e;font-size:13px;text-align:center;letter-spacing:1px;text-transform:uppercase}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tiles button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:14px;border-radius:12px;border:2px solid #3a2a25;background:#0e0b0b;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.tiles button i{font-style:normal;font-size:24px}.tiles button b{font-size:16px}.tiles button small{color:#b9a79e;font-size:12px}
+.tiles button.on{border-color:#ffb08f;background:#24180f;box-shadow:0 0 0 3px #ff5a2a33}
+section,.pane{display:none}section.on,.pane.on{display:block}
+h2{font-size:17px;margin:22px 0 6px;color:#ffb08f}
+.card{background:#1a1413;border:1px solid #3a2a25;border-radius:10px;padding:12px;margin:10px 0}
+.card small{color:#b9a79e;display:block}.card div{white-space:pre-wrap}
+.hot{border-color:#ff5a2a}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid .card{margin:0}.full{grid-column:1/-1}
+.time{display:flex;gap:12px;align-items:flex-start;padding:8px 0 8px 14px;border-left:2px solid #ff5a2a;margin-left:6px;position:relative}
+.time:before{content:"";position:absolute;left:-7px;top:13px;width:12px;height:12px;border-radius:50%;background:#ff5a2a}
+.time b{min-width:116px;color:#ffb08f}
+.venue{display:flex;gap:12px;align-items:center}.venue img{width:64px;height:64px;object-fit:contain;flex:none}
+.map{width:100%;height:220px;border:0;border-radius:10px;margin-top:10px}
+a.link{color:#ff5a2a;font-weight:600;text-decoration:none;display:inline-block;margin-top:6px}
+.gallery{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gallery figure{flex:0 0 86%;margin:0;scroll-snap-align:center;position:relative}
+.gallery img{width:100%;height:230px;object-fit:cover;border-radius:10px;display:block;background:#1a1413}
+.gallery figcaption{position:absolute;left:8px;bottom:8px;background:#000a;padding:2px 10px;border-radius:99px;font-size:13px}
+.hint{color:#b9a79e;font-size:13px;margin:4px 0}
+.crew{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.search{display:flex;gap:8px}.search input{flex:1}.search button{padding:0 18px;border:0;border-radius:8px;background:#ff5a2a;color:#160a05;font-weight:700;cursor:pointer}
+.artist{display:flex;gap:12px}.artist img{width:110px;height:146px;object-fit:cover;border-radius:8px;flex:none;background:#2a1f1b}
+.artist .noimg{width:110px;height:146px;border-radius:8px;flex:none;background:#2a1f1b;display:flex;align-items:center;justify-content:center;color:#7a6a63;font-size:12px;text-align:center}
+.artist h3{margin:0;font-size:18px}.team{color:#ffb08f;font-size:14px}
+.song{border-top:1px solid #2a1f1b;padding:6px 0}.song:first-of-type{border-top:0}
+label{display:block;margin:12px 0 4px}input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #3a2a25;background:#1a1413;color:inherit;font:inherit}
+.btn{width:100%;margin-top:16px;padding:14px;border:0;border-radius:8px;background:#ff5a2a;color:#160a05;font:700 16px system-ui;cursor:pointer}
+.btn:disabled{opacity:.5}.btn.ghost{background:#1a1413;color:#ff5a2a;border:1px solid #ff5a2a;margin:0 0 8px}
+.tag{display:inline-block;margin:4px 6px 0 0;padding:2px 8px;border-radius:99px;font-size:13px;background:#3a2a25}
+.ok{background:#1f6f43}.got{background:#8a6410}.bad{background:#9b2c2c}
+.files div{font-size:14px;padding:3px 0}.files .x{color:#ff8a8a}.files .v{color:#8fe3b0}
+code{background:#2a1f1b;padding:1px 6px;border-radius:4px;font-size:14px}
+#msg div{padding:2px 0}
+.sheet{width:100%;height:72vh;border:0;border-radius:10px;background:#fff}
+/* Vé */
+.ticket{position:relative;margin:16px 0 6px;border-radius:16px;overflow:hidden;border:1px solid #ff5a2a;background:#140d0b center/cover no-repeat}
+.ticket .in{display:flex;background:linear-gradient(90deg,#0e0b0bf2 0%,#0e0b0bcc 55%,#0e0b0b88 100%)}
+.ticket .main{flex:1;padding:16px 14px 14px 16px}
+.ticket .main small{color:#ffb08f;letter-spacing:2px;font-size:11px;font-weight:700}
+.ticket .main h3{margin:2px 0 0;font-size:24px;letter-spacing:2px;color:#fff}
+.ticket .main .meta{color:#e8d9d0;font-size:13px}
+.ticket .main p{margin:8px 0 0;color:#cdbdb4;font-size:13px;line-height:1.45}
+.ticket .stub{width:112px;flex:none;border-left:2px dashed #ff5a2a99;padding:16px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#ff5a2a1f;position:relative}
+.ticket .stub:before,.ticket .stub:after{content:"";position:absolute;left:-11px;width:20px;height:20px;border-radius:50%;background:#0e0b0b;border:1px solid #ff5a2a}
+.ticket .stub:before{top:-11px}.ticket .stub:after{bottom:-11px}
+.ticket .price{font-size:26px;font-weight:800;color:#ff5a2a;line-height:1}
+.ticket .stub span{font-size:11px;color:#e8d9d0;margin-top:6px}
+.buy{display:block;text-align:center;text-decoration:none;margin:10px 0 4px;padding:15px;border-radius:12px;background:linear-gradient(90deg,#ff5a2a,#ff8a3d);color:#160a05;font:800 17px system-ui;box-shadow:0 6px 20px #ff5a2a44}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0 0}
+.steps div{background:#1a1413;border:1px solid #3a2a25;border-radius:8px;padding:8px;font-size:12px;color:#cdbdb4;text-align:center}
+.steps b{display:block;color:#ff5a2a;font-size:15px}
+#fab{position:fixed;right:14px;bottom:14px;z-index:15;display:none;padding:12px 18px;border-radius:99px;background:#ff5a2a;color:#160a05;font:800 15px system-ui;text-decoration:none;box-shadow:0 6px 20px #0009}
+#fab.on{display:block}
+</style></head><body><main>
+<div class="brand"><img id="lgVcl" alt="VCL Studios"><span>×</span><img id="lgJm" alt="JM Crew"></div>
+<h1 id="title">UNDERFIRE II</h1>
+<p class="sub" id="sub"></p>
+<nav><button class="on" data-t="info">Thông tin</button><button data-t="send">Nộp beat & poster</button><button data-t="list">Line-up</button></nav>
+
+<section id="info" class="on">
+  <div id="notice"></div>
+  <div id="ticketBox"></div>
+  <div class="pick"><p>Bạn muốn xem gì?</p>
+    <div class="tiles">
+      <button class="on" data-p="show"><i>🎤</i><b>Thông tin Show</b><small>Lịch, địa điểm, vé, ảnh quán</small></button>
+      <button data-p="artist"><i>🎧</i><b>Thông tin nghệ sĩ</b><small>Tra cứu bài, tổ đội, poster</small></button>
+    </div>
+  </div>
+
+  <div class="pane on" id="show">
+    <h2>Lịch trình</h2><div id="timeline"></div>
+    <h2>Địa điểm</h2><div class="card" id="venue"></div>
+    <h2>Lưu ý</h2><div class="grid" id="facts"></div>
+    <h2>Không gian quán</h2>
+    <div class="gallery" id="gallery"></div><p class="hint" style="text-align:center">← Vuốt ngang để xem thêm ảnh →</p>
+  </div>
+
+  <div class="pane" id="artist">
+    <h2>Tra cứu nghệ sĩ</h2>
+    <form class="search" id="sf"><input id="q" placeholder="Gõ nghệ danh..." autocomplete="off"><button>Tìm</button></form>
+    <p class="hint">Kiểm tra BTC đã nhận bài và poster của bạn chưa.</p>
+    <div id="result"></div>
+    <h2>Ekip</h2><div id="ekip"></div>
+  </div>
+</section>
+
+<section id="send"><form id="f">
+<div class="card hot"><small>Quy định đặt tên</small>
+<div>🎵 Beat: <code>Tên bài - Tên nghệ sĩ</code>
+ví dụ <code>Underfire - Mùa Đông.wav</code>
+
+🖼 Poster: ảnh cá nhân, tên file là <code>Tên nghệ sĩ</code>
+ví dụ <code>Mùa Đông.jpg</code></div></div>
+<label>Tổ đội *</label><input name="doi" required placeholder="Tên crew / team">
+<label>Người gửi (đội trưởng hoặc nghệ sĩ) *</label><input name="nguoigui" required>
+<label>SĐT / Zalo *</label><input name="lienhe" required>
+<div class="card"><b>Beat</b> <small>Chọn được nhiều file cùng lúc · WAV/MP3 · tối đa 30 MB/file</small>
+<input type="file" id="beats" multiple accept="audio/*,.wav,.mp3,.m4a,.flac,.aif,.aiff"><div class="files" id="beatList"></div></div>
+<div class="card"><b>Poster (ảnh cá nhân)</b> <small>Chọn được nhiều ảnh · JPG/PNG · tối đa 30 MB/file</small>
+<input type="file" id="posters" multiple accept="image/*"><div class="files" id="posterList"></div></div>
+<div class="card" id="linkCard"><b>File trên 30 MB hoặc đã có sẵn trên Drive?</b> <small>Dán link thư mục Drive (nhớ bật "Bất kỳ ai có đường liên kết"), file bên trong vẫn đặt tên theo quy định</small>
+<input id="link" type="url" placeholder="https://drive.google.com/..."></div>
+<button class="btn" id="btn">Gửi</button><div id="msg"></div></form></section>
+
+<section id="list">
+  <a class="btn ghost" id="openSheet" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none">📋 Mở bảng tổng hợp ở tab mới</a>
+  <iframe class="sheet" id="sheet" title="Bảng tổng hợp line-up"></iframe>
+</section>
+</main>
+<a id="fab" target="_blank" rel="noopener">🎟 Mua vé</a>
+<script>
+// Ảnh nằm trong thư mục Drive "WEB (ảnh công khai cho web)"
+const IMG = id => 'https://lh3.googleusercontent.com/d/' + id + '=w1400';
+const LOGO = { vcl: '1W82tC_KiYl_pYaakiEsndz0dz7-0HvDP', jm: '15u9iu9wdlsar6l0tpBmqbRdaTdNkaBlF', valhalla: '1KdqQuS342_Qmd46VmNVkf9YgxBqefjml' };
+const PHOTOS = [
+  ['Sân khấu chính', '1aGKRnkD_4B6UmTXwKfwl9KrmdfOLCdWf'], ['Quầy bar & sân khấu', '1BUHAWdcAOcRUfUso_hqUnQKUPNOCvwGG'],
+  ['Tầng lửng', '16dOTfF8fQESUzYz9xQf9QEpbAnI1ACvM'], ['Sân vườn', '1tLm2HPEAfmKgieRZtjaQdlDllqLnnSTA'],
+  ['Khu chòi ngoài trời', '1Yq--ib7B8Cp_gZhAiwhIPgXeG82EZccS'], ['Phòng bi-a', '1gkdwxkpfikO1wSo0fP6ZkzSiYCDp0bAo']];
+const LIM = { beat: 30 * 1048576, poster: 30 * 1048576 };
+
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+// Trang này gọi Apps Script ở chế độ ẩn danh, nên ai cũng mở được (kể cả máy đăng nhập nhiều tài khoản Google)
+const API = 'https://script.google.com/macros/s/AKfycbxagigtTm3XuJyU-_EnS1nHzPabZDof_3lJA05vTp_iX0VuePL4OQg_qiTux0z3iYSt7w/exec';
+const live = true;
+async function call(fn, ...a) {
+  let res;
+  if (fn === 'getData') res = await fetch(API + '?api=data');
+  else if (fn === 'lookupArtist') res = await fetch(API + '?api=lookup&q=' + encodeURIComponent(a[0]));
+  else {
+    const body = fn === 'uploadDirect' ? { fn: fn, meta: a[0], file: a[1] } : { fn: fn, meta: a[0], link: a[1] };
+    res = await fetch(API, { method: 'POST', body: JSON.stringify(body) });
+  }
+  if (!res.ok) throw new Error('Mạng lỗi (' + res.status + '), thử lại.');
+  const j = await res.json();
+  if (!j.ok) throw new Error(j.error);
+  return j.result;
+}
+let sheetId = '';
+
+$('lgVcl').src = IMG(LOGO.vcl); $('lgJm').src = IMG(LOGO.jm);
+PHOTOS.forEach(([cap, id]) => { const f = el('figure'), i = el('img'); i.src = IMG(id); i.alt = cap; i.loading = 'lazy'; f.append(i, el('figcaption', cap)); $('gallery').append(f); });
+
+const tabs = (sel, attr, onShow) => document.querySelectorAll(sel).forEach(b => b.onclick = () => {
+  document.querySelectorAll(sel).forEach(x => { x.classList.remove('on'); $(x.dataset[attr]).classList.remove('on'); });
+  b.classList.add('on'); $(b.dataset[attr]).classList.add('on'); if (onShow) onShow(b.dataset[attr]);
+});
+tabs('nav button', 't', t => { if (t === 'list') openSheet(); });
+tabs('.tiles button', 'p');
+
+function openSheet() {
+  if (!sheetId) return;
+  const u = 'https://docs.google.com/spreadsheets/d/' + sheetId;
+  $('openSheet').href = u + '/edit?usp=sharing';
+  if (!$('sheet').src) $('sheet').src = u + '/preview';
+}
+
+function cardsFor(box, I, keys) {
+  box.replaceChildren(...keys.filter(k => I[k]).map(k => {
+    const c = el('div', '', 'card'); c.append(el('small', k), el('div', I[k]));
+    if (I[k].length > 40) c.classList.add('full');
+    return c;
+  }));
+  if (!box.children.length) box.append(el('div', 'Sẽ cập nhật', 'card full'));
+}
+
+function render(d) {
+  const I = d.info; sheetId = d.sheetId || '';
+  $('title').textContent = I['Tên show'] || 'UNDERFIRE II';
+  $('sub').textContent = [I['Ngày diễn'], I['Địa điểm']].filter(Boolean).join(' · ');
+  $('notice').replaceChildren();
+  if (I['Thông báo']) { const c = el('div', '', 'card hot'); c.append(el('small', '📢 Thông báo'), el('div', I['Thông báo'])); $('notice').append(c); }
+  if (I['Hạn nộp nhạc & ảnh']) { const c = el('div', '', 'card'); c.append(el('small', '⏰ Hạn nộp beat & poster'), el('div', I['Hạn nộp nhạc & ảnh'])); $('notice').append(c); }
+
+  $('timeline').replaceChildren(...[
+    [I['Giờ nghệ sĩ có mặt'], 'Nghệ sĩ có mặt', 'Check-in với BTC'],
+    [I['Soundcheck'], 'Soundcheck', 'Test âm thanh theo thứ tự line-up'],
+    [I['Giờ diễn'], 'Show diễn', I['Thời lượng mỗi tiết mục'] ? 'Mỗi tiết mục: ' + I['Thời lượng mỗi tiết mục'] : 'Diễn theo line-up']
+  ].filter(r => r[0]).map(([t, a, b]) => { const r = el('div', '', 'time'), x = el('div'); x.append(el('div', a), el('small', b)); r.append(el('b', t.split(' (')[0]), x); return r; }));
+
+  const v = $('venue'); v.replaceChildren();
+  const top = el('div', '', 'venue'), lg = el('img'); lg.src = IMG(LOGO.valhalla); lg.alt = 'Valhalla';
+  const txt = el('div'); txt.append(el('b', I['Địa điểm'] || 'Valhalla'), el('div', I['Địa chỉ'] || 'Sẽ cập nhật'));
+  if (I['Ngày diễn']) txt.append(el('small', I['Ngày diễn']));
+  top.append(lg, txt); v.append(top);
+  const q = encodeURIComponent([I['Địa điểm'], I['Địa chỉ']].filter(Boolean).join(', '));
+  if (I['Địa chỉ']) {
+    const a = el('a', '📍 Mở Google Maps chỉ đường', 'link');
+    a.href = /^https:\/\//.test(I['Link Google Map'] || '') ? I['Link Google Map'] : 'https://www.google.com/maps/search/?api=1&query=' + q;
+    a.target = '_blank'; a.rel = 'noopener';
+    const m = el('iframe', '', 'map'); m.loading = 'lazy'; m.src = 'https://www.google.com/maps?q=' + q + '&output=embed'; m.title = 'Bản đồ';
+    v.append(a, m);
+  }
+  cardsFor($('facts'), I, ['Lưu ý khán giả', 'Gửi xe', 'Liên hệ BTC']);
+  renderTicket(I);
+
+  $('ekip').replaceChildren(...(d.ekip || []).map(e => {
+    const c = el('div', '', 'card crew'), left = el('div');
+    left.append(el('small', e.vai), el('b', e.ten)); if (e.ghichu) left.append(el('small', e.ghichu)); c.append(left);
+    if (e.link) { const a = el('a', 'Xem ↗', 'link'); a.href = e.link; a.target = '_blank'; a.rel = 'noopener'; c.append(a); }
+    return c;
+  }));
+  if (!(d.ekip || []).length) $('ekip').append(el('div', 'DJ, Art và ekip sẽ cập nhật sớm.', 'card'));
+}
+
+
+// Khối mua vé
+function renderTicket(I) {
+  const box = $('ticketBox'); box.replaceChildren();
+  const url = I['Link mua vé'];
+  if (!/^https:\/\//.test(url || '')) return;
+  const imgId = (String(I['Ảnh vé (ID ảnh Drive, trống = ảnh sân khấu)'] || '').match(/[-\w]{25,}/) || [PHOTOS[0][1]])[0];
+  const t = el('div', '', 'ticket'); t.style.backgroundImage = 'url(' + IMG(imgId) + ')';
+  const inn = el('div', '', 'in'), main = el('div', '', 'main'), stub = el('div', '', 'stub');
+  main.append(el('small', 'VÉ VÀO CỬA'), el('h3', I['Tên show'] || 'UNDERFIRE II'),
+    el('div', [I['Ngày diễn'], I['Giờ diễn']].filter(Boolean).join(' · '), 'meta'),
+    el('div', I['Địa điểm'] || '', 'meta'));
+  if (I['Giới thiệu show']) main.append(el('p', I['Giới thiệu show']));
+  stub.append(el('div', (I['Giá vé'] || '').replace('.000đ', 'K').replace('.000', 'K'), 'price'), el('span', I['Vé bao gồm'] || ''));
+  inn.append(main, stub); t.append(inn);
+  const a = el('a', '🎟 Mua vé ngay →', 'buy'); a.href = url; a.target = '_blank'; a.rel = 'noopener';
+  const steps = el('div', '', 'steps');
+  [['1', 'Điền tên & email'], ['2', 'Chuyển khoản / quét QR'], ['3', 'Gửi ảnh hoá đơn']].forEach(([n, x]) => { const d = el('div', x); d.prepend(el('b', n)); steps.append(d); });
+  box.append(t, a, steps, el('p', 'Cần đăng nhập Gmail để tải ảnh hoá đơn lên form.', 'hint'));
+  $('fab').href = url; $('fab').textContent = '🎟 Mua vé ' + (I['Giá vé'] || '').replace('.000đ', 'K');
+  fabOn = true; fabUpdate();
+}
+let fabOn = false;
+const fabUpdate = () => $('fab').classList.toggle('on', fabOn && !$('send').classList.contains('on') && !$('list').classList.contains('on'));
+document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', fabUpdate));
+
+// Tra cứu nghệ sĩ
+const cls = s => s === 'Chuẩn' ? 'tag ok' : s === 'Đã nhận' ? 'tag got' : s === 'Cần gửi lại' ? 'tag bad' : 'tag';
+function showArtists(list) {
+  const box = $('result'); box.replaceChildren();
+  if (!list.length) { box.append(el('div', 'Chưa thấy nghệ sĩ này. Kiểm tra lại tên, hoặc bạn chưa nộp beat/poster.', 'card')); return; }
+  list.forEach(a => {
+    const c = el('div', '', 'card artist');
+    if (a.poster) { const i = el('img'); i.src = a.poster; i.alt = 'Poster ' + a.ten; c.append(i); } else c.append(el('div', 'Chưa có poster', 'noimg'));
+    const r = el('div'); r.style.flex = '1';
+    r.append(el('h3', a.ten), el('div', a.doi ? 'Tổ đội: ' + a.doi : '', 'team'), el('span', 'Poster: ' + a.ttPoster, cls(a.ttPoster)));
+    if (!a.bai.length) r.append(el('div', 'Chưa có bài nào.', 'hint'));
+    a.bai.forEach(b => {
+      const s = el('div', '', 'song');
+      s.append(el('b', '🎵 ' + b.ten), el('small', [b.key && 'Key ' + b.key, b.stt && 'Diễn #' + b.stt, b.gio].filter(Boolean).join(' · ')), el('span', 'Beat: ' + b.tt, cls(b.tt)));
+      r.append(s);
+    });
+    c.append(r); box.append(c);
+  });
+}
+$('sf').onsubmit = e => {
+  e.preventDefault();
+  const q = $('q').value.trim(); if (q.length < 2) return;
+  $('result').replaceChildren(el('div', 'Đang tìm...', 'hint'));
+  if (!live) { showArtists([{ ten: 'Mùa Đông', doi: 'VCL', ttPoster: 'Chuẩn', poster: '', bai: [{ ten: 'Underfire', key: 'Am', tt: 'Chuẩn', stt: '3', gio: '20:10' }] }]); return; }
+  call('lookupArtist', q).then(showArtists).catch(err => $('result').replaceChildren(el('div', 'Lỗi: ' + err.message, 'card hot')));
+};
+
+// Kiểm tra tên file trước khi gửi
+const okBeat = n => { const p = n.replace(/\.[^.]+$/, '').split(/\s+-\s+/); return p.length >= 2 && p.length <= 3 && p.every(s => s.trim()); };
+function listFiles(input, box, check, hint, max) {
+  box.replaceChildren(...[...input.files].map(f => {
+    const bad = !check(f.name) ? hint : f.size > max ? 'quá ' + Math.round(max / 1048576) + ' MB, gửi link Drive bên dưới' : '';
+    return el('div', (bad ? '✗ ' : '✓ ') + f.name + (bad ? ' (' + bad + ')' : ''), bad ? 'x' : 'v');
+  }));
+}
+$('beats').onchange = () => listFiles($('beats'), $('beatList'), okBeat, 'sai mẫu tên', LIM.beat);
+$('posters').onchange = () => listFiles($('posters'), $('posterList'), n => n.replace(/\.[^.]+$/, '').trim().length > 0, 'thiếu tên', LIM.poster);
+
+const toB64 = f => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1]); r.onerror = no; r.readAsDataURL(f); });
+// Gửi mỗi file trong 1 lần
+async function sendFile(kind, file, meta) {
+  const data = await toB64(file);
+  return call('uploadDirect', meta, { kind: kind, name: file.name, mime: file.type, data: data });
+}
+
+$('f').onsubmit = async e => {
+  e.preventDefault();
+  const f = e.target, msg = $('msg'), btn = $('btn');
+  const meta = { doi: f.doi.value, nguoigui: f.nguoigui.value, lienhe: f.lienhe.value };
+  const beats = [...$('beats').files], posters = [...$('posters').files], link = $('link').value.trim();
+  const say = (t, c) => msg.append(el('div', t, c));
+  msg.replaceChildren();
+  if (beats.some(x => !okBeat(x.name))) { say('Có file beat sai mẫu tên (đánh dấu ✗), sửa lại rồi gửi.', 'x'); return; }
+  const big = beats.filter(x => x.size > LIM.beat).concat(posters.filter(x => x.size > LIM.poster));
+  if (big.length && !link) { say('Có file quá 30 MB: dán link Drive chứa các file đó vào ô bên dưới rồi bấm Gửi.', 'x'); $('link').focus(); $('linkCard').classList.add('hot'); return; }
+  const small = f => f.size <= (beats.includes(f) ? LIM.beat : LIM.poster);
+  if (!beats.length && !posters.length && !link) { say('Chưa chọn file hoặc dán link nào.', 'x'); return; }
+  if (!live) { say('Bản xem thử, chưa gửi được.'); return; }
+  btn.disabled = true;
+  const jobs = beats.filter(small).map(x => ['beat', x]).concat(posters.filter(small).map(x => ['poster', x]));
+  big.forEach(x => say('↪ ' + x.name + ': gửi qua link Drive'));
+  let n = 0, fail = 0;
+  for (const [kind, file] of jobs) {
+    n++;
+    btn.textContent = 'Đang gửi ' + n + '/' + jobs.length + '... đừng tắt trang';
+    try { const t = await sendFile(kind, file, meta); say('✓ ' + t, 'v'); }
+    catch (err) { fail++; say('✗ ' + file.name + ': ' + err.message, 'x'); }
+  }
+  if (link) { try { await call('submitLink', meta, link); say('✓ Đã nhận link Drive', 'v'); } catch (err) { fail++; say('✗ Link: ' + err.message, 'x'); } }
+  btn.disabled = false; btn.textContent = 'Gửi';
+  say(fail ? 'Có ' + fail + ' mục lỗi, xem ở trên.' : 'Xong! Tra cứu tên ở mục Thông tin nghệ sĩ để kiểm tra.', fail ? 'x' : 'v');
+  if (!fail) { $('beats').value = ''; $('posters').value = ''; $('link').value = ''; $('beatList').replaceChildren(); $('posterList').replaceChildren(); }
+};
+
+const DEMO = { info: { 'Tên show': 'UNDERFIRE II', 'Ngày diễn': 'Thứ Năm, 21/01/2027', 'Soundcheck': '17:30 – 19:00', 'Giờ diễn': '19:30 – 23:00',
+  'Địa điểm': 'Valhalla Restobar', 'Địa chỉ': '27 ngõ 52 Tô Ngọc Vân, Tây Hồ, Hà Nội', 'Giá vé': '150.000đ', 'Vé bao gồm': 'Vé vào cửa + 1 nước/mix tự chọn tại quầy', 'Link mua vé': 'https://docs.google.com/forms/d/e/1FAIpQLSe8PPiZ6erL6VnlOhd6w-TzNJz7o6t4LEJXjdjyhceiBlDiWA/viewform', 'Giới thiệu show': 'Show Rap Hip Hop Underground mang tới những ngọn lửa rực nóng của riêng từng nghệ sĩ.', 'Giờ nghệ sĩ có mặt': '17:15 (trước soundcheck)', 'Thông báo': '(Bản xem thử, dữ liệu mẫu)' },
+  ekip: [{ vai: 'DJ', ten: 'DJ (tên)', link: 'https://instagram.com', ghichu: '' }] };
+if (live) call('getData').then(render).catch(err => $('notice').replaceChildren(el('div', 'Lỗi tải dữ liệu: ' + err.message, 'card hot')));
+else render(DEMO);
+</script></body></html>
