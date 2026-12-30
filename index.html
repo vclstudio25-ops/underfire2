@@ -176,6 +176,7 @@ nav button.on i,.tiles button.on i,.buy i{background:#fff;color:#1d0b03}.buy i{f
 /* ---- Chữ đen trên nền cam ---- */
 :root{--or:#ff5a2a}
 nav button[data-t].on,.tiles button[data-p].on b,.btn,.buy,.blk .search button,.rows li:before,#fab{color:#0d0705;font-weight:800}
+.thieu{margin-top:10px;padding:12px 14px;border:1px solid #ff9468;border-radius:12px;background:#3a2118;color:#ffd9c7;font-weight:700}
 </style></head><body><main>
 <div class="hero"><div class="brand"><img id="lgVcl" alt="VCL Studios"><span>×</span><img id="lgJm" alt="JM Crew"></div>
 <h1 id="title">UNDERFIRE II</h1>
@@ -399,8 +400,11 @@ $('f').onsubmit = async e => {
   btn.disabled = true; btn.textContent = 'Đang nhận file, chờ chút... đừng tắt trang';
   try {
     const t = await call('submitDrive', meta, link);
-    msg.append(el('div', '✓ Đã nhận: ' + t, 'v'), el('div', 'Xong! Vào Thông tin, bấm Tra cứu nghệ sĩ để kiểm tra. Bạn có thể tắt chia sẻ link Drive nếu muốn.', 'v'));
-    $('link').value = '';
+    const coNhac = /Beat: /.test(t), coAnh = /Poster: /.test(t);
+    msg.append(el('div', '✓ Đã nhận: ' + t, 'v'));
+    if (!coNhac) msg.append(el('div', '⚠️ CHƯA CÓ NHẠC: thư mục của bạn không có file nhạc nào (WAV, MP3, M4A, FLAC). Hãy tải nhạc lên đúng thư mục đó, chờ tải xong rồi bấm Gửi bài lại.', 'x thieu'));
+    if (!coAnh) msg.append(el('div', '⚠️ CHƯA CÓ ẢNH: thư mục chưa có ảnh poster (JPG, PNG). Thêm ảnh vào thư mục rồi bấm Gửi bài lại.', 'x thieu'));
+    if (coNhac && coAnh) { msg.append(el('div', 'Xong, đủ nhạc và ảnh! Vào Thông tin, bấm Tra cứu nghệ sĩ để kiểm tra.', 'v')); $('link').value = ''; }
   } catch (err) { msg.append(el('div', '✗ ' + err.message, 'x')); }
   btn.disabled = false; btn.textContent = 'Gửi bài';
 };
@@ -409,7 +413,7 @@ $('f').onsubmit = async e => {
 const SNAP = { info: { 'Tên show': 'UNDERFIRE II', 'Ngày diễn': 'Thứ Năm, 21/01/2027', 'Soundcheck': '17:30 – 19:00', 'Giờ diễn': '19:30 – 23:00',
   'Địa điểm': 'Valhalla Restobar', 'Địa chỉ': '27 ngõ 52 Tô Ngọc Vân, Tây Hồ, Hà Nội', 'Giờ nghệ sĩ có mặt': '17:15 (trước soundcheck)',
   'Giá vé': '150.000đ', 'Vé bao gồm': 'Vé vào cửa + 1 nước/mix tự chọn tại quầy',
-  'Link mua vé': 'https://docs.google.com/forms/d/e/1FAIpQLSe8PPiZ6erL6VnlOhd6w-TzNJz7o6t4LEJXjdjyhceiBlDiWA/viewform',
+  'Link mua vé': 'https://forms.gle/8tZtLBzTEEkuDKnTA',
   'Giới thiệu show': 'Show Rap Hip Hop Underground mang tới những ngọn lửa rực nóng của riêng từng nghệ sĩ. Dành cho những ai yêu nghệ thuật nói chung và dòng nhạc Rap nói riêng. Chúng tôi đợi bạn!' },
   ekip: [], sheetId: '1D7JSLb1heKJtqD13c5Z_7EVrDYLyswIsViVa5AkrjyE' };
 let shown = '';
