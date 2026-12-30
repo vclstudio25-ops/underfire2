@@ -1,5 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>UNDERFIRE II – 21/01/2027 @ Valhalla Restobar</title><meta name="description" content="Show Rap Hip Hop Underground UNDERFIRE II. Mua vé 150K, nộp beat & poster, xem line-up."><base target="_blank">
+<link rel="preconnect" href="https://lh3.googleusercontent.com"><link rel="preconnect" href="https://script.google.com" crossorigin>
+<link rel="preload" as="image" href="https://lh3.googleusercontent.com/d/1aGKRnkD_4B6UmTXwKfwl9KrmdfOLCdWf=w900">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0e0b0b;color:#f4eee9;font:16px/1.5 system-ui,sans-serif}
 main{max-width:680px;margin:auto;padding:16px}
@@ -10,28 +12,42 @@ h1{margin:6px 0 0;color:#ff5a2a;letter-spacing:3px;text-align:center;font-size:3
 nav{display:flex;gap:6px;position:sticky;top:0;z-index:5;background:#0e0b0b;padding:8px 0;border-bottom:1px solid #2a1f1b}
 nav button{flex:1;padding:10px 4px;border:1px solid #3a2a25;border-radius:8px;background:#1a1413;color:inherit;font:inherit;font-size:14px;cursor:pointer}
 nav button.on{background:#ff5a2a;border-color:#ff5a2a;color:#160a05;font-weight:700}
+nav button[data-t=send].on{background:#4ba0ff;border-color:#4ba0ff}nav button[data-t=list].on{background:#2dbe96;border-color:#2dbe96}
 /* 2 ô chọn trong tab Thông tin: khác hẳn thanh tab phía trên */
 .pick{margin:22px 0 6px;padding:14px;border-radius:14px;background:linear-gradient(160deg,#1d1512,#120e0d);border:1px dashed #4a352d}
 .pick p{margin:0 0 10px;color:#b9a79e;font-size:13px;text-align:center;letter-spacing:1px;text-transform:uppercase}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .tiles button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:14px;border-radius:12px;border:2px solid #3a2a25;background:#0e0b0b;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .tiles button i{font-style:normal;font-size:24px}.tiles button b{font-size:16px}.tiles button small{color:#b9a79e;font-size:12px}
-.tiles button.on{border-color:#ffb08f;background:#24180f;box-shadow:0 0 0 3px #ff5a2a33}
+.tiles button.on{border-color:#f5b932;background:#251c0c;box-shadow:0 0 0 3px #f5b93233}.tiles button[data-p=artist].on{border-color:#4ba0ff;background:#0f1b2a;box-shadow:0 0 0 3px #4ba0ff33}
 label.chk{display:flex;align-items:center;gap:10px;margin:8px 0 0;padding:10px 12px;border:1px dashed #5a3a2e;border-radius:8px;background:#140e0d;cursor:pointer}label.chk input{width:auto;margin:0;accent-color:#ff5a2a;transform:scale(1.3)}input:disabled{opacity:.45}
-.rulesBtn{display:flex;align-items:center;gap:12px;width:100%;margin-top:10px;padding:13px 14px;border-radius:12px;border:2px solid #ff5a2a;background:linear-gradient(120deg,#2a140c,#1a100c);color:inherit;font:inherit;text-align:left;cursor:pointer}
-.rulesBtn i{font-style:normal;font-size:26px}.rulesBtn b{display:block;font-size:16px}.rulesBtn small{color:#d3b9ab;font-size:12px}
-#modal{display:none;position:fixed;inset:0;z-index:50;background:#000b;align-items:flex-end;justify-content:center;padding:0}
-#modal.on{display:flex}
-#modal .box{background:#171110;border:1px solid #4a352d;border-radius:16px 16px 0 0;width:100%;max-width:560px;max-height:88vh;overflow:auto;padding:18px 18px 26px;position:relative}
-@media(min-width:600px){#modal{align-items:center}#modal .box{border-radius:16px}}
-#modal h3{margin:0 40px 4px 0;font-size:19px;color:#ffb08f}#modal h4{margin:18px 0 6px;font-size:14px;letter-spacing:1px;text-transform:uppercase;color:#ff8a5c}
-#modal ul{margin:0;padding-left:20px;line-height:1.65}#modal li{margin:4px 0}
-#modal .x{position:absolute;top:10px;right:12px;width:34px;height:34px;border-radius:50%;border:1px solid #4a352d;background:#241a17;color:inherit;font-size:18px;cursor:pointer}
-#modal .perk{background:#1f1613;border:1px solid #3a2a25;border-radius:10px;padding:10px 12px;margin:6px 0;line-height:1.55}
+
+
+
+
+
+@media(prefers-reduced-motion:reduce){.ticket .bg{transition:none}}
+
+
+
+/* Mỗi phần 1 màu: đặt --r (màu nền/viền) và --t (màu chữ tiêu đề) */
+.c-ve{--r:255 90 42;--t:#ffa27f}.c-lich{--r:245 185 50;--t:#ffd470}.c-dia{--r:45 190 150;--t:#7fe3c6}.c-anh{--r:165 120 255;--t:#c9afff}
+.c-ns{--r:75 160 255;--t:#9accff}.c-ekip{--r:240 100 170;--t:#ffa3cf}.c-luat{--r:240 70 80;--t:#ff9a9f}
+.blk{margin:20px 0;border-radius:16px;border:1px solid rgb(var(--r) / .45);background:rgb(var(--r) / .06);overflow:hidden}
+.blk>header{display:flex;align-items:center;gap:10px;padding:11px 14px;background:rgb(var(--r) / .16);border-bottom:1px solid rgb(var(--r) / .3)}
+.blk>header i{font-style:normal;flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgb(var(--r) / .28);font-size:18px;font-weight:800;color:var(--t)}
+.blk>header h2{margin:0;font-size:17px;line-height:1.25;color:var(--t)}.blk>header small{display:block;color:#c9bbb3;font-size:12.5px}
+.blk>.bd{padding:14px}.blk .card{background:#0e0b0bb0;border-color:rgb(var(--r) / .28)}.blk .card:first-child{margin-top:0}.blk .card:last-child{margin-bottom:0}
+.blk .time{border-left-color:rgb(var(--r))}.blk .time:before{background:rgb(var(--r))}.blk .time b{color:var(--t)}
+.blk a.link{color:var(--t)}.blk .search button{background:rgb(var(--r))}.blk .search input,.blk input{border-color:rgb(var(--r) / .4);background:#0e0b0b}
+.blk label:first-child{margin-top:0}.blk code{background:rgb(var(--r) / .2)}
+.blk .guide{border-color:rgb(var(--r) / .5);background:#0e0b0b}.blk .guide summary{color:var(--t)}
+#result:not(:empty){margin-top:12px}.blk .time small{color:#c9bbb3}.blk label.chk{border-color:rgb(var(--r) / .4);background:#0e0b0b80}.blk .bd>.hint:last-child{margin-bottom:0}
+.names{display:grid;gap:8px;margin:0 0 10px}.names div{background:#0e0b0bb0;border:1px solid rgb(var(--r) / .28);border-radius:10px;padding:9px 12px}.names small{display:block;color:#c9bbb3}
 section,.pane{display:none}section.on,.pane.on{display:block}
 h2{font-size:17px;margin:22px 0 6px;color:#ffb08f}
 .card{background:#1a1413;border:1px solid #3a2a25;border-radius:10px;padding:12px;margin:10px 0}
-.card small{color:#b9a79e;display:block}.guide{margin-top:10px;background:#120d0c;border:1px dashed #5a3a2e;border-radius:8px;padding:10px}.guide summary{cursor:pointer;color:#ff8a5c;font-weight:600}.guide div{margin-top:8px;line-height:1.6;font-weight:400}.guide div b{font-weight:700}.card div{white-space:pre-wrap}
+.card small{color:#b9a79e;display:block}.guide{margin-top:10px;background:#120d0c;border:1px dashed #5a3a2e;border-radius:8px;padding:10px}.guide summary{cursor:pointer;color:#ff8a5c;font-weight:600}.guide div{white-space:pre-wrap;margin-top:8px;line-height:1.6;font-weight:400}.guide div b{font-weight:700}.card div{white-space:pre-wrap}
 .hot{border-color:#ff5a2a}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid .card{margin:0}.full{grid-column:1/-1}
 .time{display:flex;gap:12px;align-items:flex-start;padding:8px 0 8px 14px;border-left:2px solid #ff5a2a;margin-left:6px;position:relative}
@@ -44,6 +60,7 @@ a.link{color:#ff5a2a;font-weight:600;text-decoration:none;display:inline-block;m
 .gallery figure{flex:0 0 86%;margin:0;scroll-snap-align:center;position:relative}
 .gallery img{width:100%;height:230px;object-fit:cover;border-radius:10px;display:block;background:#1a1413}
 .gallery figcaption{position:absolute;left:8px;bottom:8px;background:#000a;padding:2px 10px;border-radius:99px;font-size:13px}
+.blk[hidden]{display:none}
 .hint{color:#b9a79e;font-size:13px;margin:4px 0}
 .crew{display:flex;justify-content:space-between;gap:10px;align-items:center}
 .search{display:flex;gap:8px}.search input{flex:1}.search button{padding:0 18px;border:0;border-radius:8px;background:#ff5a2a;color:#160a05;font-weight:700;cursor:pointer}
@@ -61,7 +78,8 @@ code{background:#2a1f1b;padding:1px 6px;border-radius:4px;font-size:14px}
 #msg div{padding:2px 0}
 .sheet{width:100%;height:72vh;border:0;border-radius:10px;background:#fff}
 /* Vé */
-.ticket{position:relative;margin:16px 0 6px;border-radius:16px;overflow:hidden;border:1px solid #ff5a2a;background:#140d0b center/cover no-repeat}
+.ticket{position:relative;margin:0 0 6px;border-radius:16px;overflow:hidden;border:1px solid #ff5a2a;background:#2a140c;isolation:isolate}
+.ticket .bg{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}.ticket .bg.ok2{opacity:1}
 .ticket .in{display:flex;background:linear-gradient(90deg,#0e0b0bf2 0%,#0e0b0bcc 55%,#0e0b0b88 100%)}
 .ticket .main{flex:1;padding:16px 14px 14px 16px}
 .ticket .main small{color:#ffb08f;letter-spacing:2px;font-size:11px;font-weight:700}
@@ -73,104 +91,157 @@ code{background:#2a1f1b;padding:1px 6px;border-radius:4px;font-size:14px}
 .ticket .stub:before{top:-11px}.ticket .stub:after{bottom:-11px}
 .ticket .price{font-size:26px;font-weight:800;color:#ff5a2a;line-height:1}
 .ticket .stub span{font-size:11px;color:#e8d9d0;margin-top:6px}
+.ticket h3{font-weight:800}
 .buy{display:block;text-align:center;text-decoration:none;margin:10px 0 4px;padding:15px;border-radius:12px;background:linear-gradient(90deg,#ff5a2a,#ff8a3d);color:#160a05;font:800 17px system-ui;box-shadow:0 6px 20px #ff5a2a44}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0 0}
 .steps div{background:#1a1413;border:1px solid #3a2a25;border-radius:8px;padding:8px;font-size:12px;color:#cdbdb4;text-align:center}
 .steps b{display:block;color:#ff5a2a;font-size:15px}
 #fab{position:fixed;right:14px;bottom:14px;z-index:15;display:none;padding:12px 18px;border-radius:99px;background:#ff5a2a;color:#160a05;font:800 15px system-ui;text-decoration:none;box-shadow:0 6px 20px #0009}
 #fab.on{display:block}
+:root{--bg:#0f0d0d;--top:#0f0d0d;--lg:none;--sf:#1d1816;--in:#1d1816;--ln:#40352f;--tx:#e6dad0;--hd:#fff1e5;--mu:#c0b0a5;--ac:#ff9468;--tint:#3d2a21}.blk{--sf:#2b2a2a;--in:#151313;--ln:#434040;--tx:#dcd7d3;--hd:#f5f1ed;--mu:#b3aca7;--ac:#ff9468;--tint:#443129}.blk .card,.names div,.steps div,.blk label.chk,.blk .guide{--sf:#1d1816;--in:#1d1816;--ln:#40352f;--tx:#e6dad0;--hd:#fff1e5;--mu:#c0b0a5;--ac:#ff9468;--tint:#3d2a21}
+/* ---- Giao diện: 1 màu nhấn cam, khối rõ ràng, chữ dịu mắt ---- */
+[class*=c-]{--r:255 90 42;--t:var(--ac)}
+body{background:var(--bg);color:var(--tx);line-height:1.6}main{padding-top:0}
+.hero,nav{background:var(--top);box-shadow:0 0 0 100vmax var(--top);clip-path:inset(0 -100vmax)}
+.hero{padding:14px 0 6px;color:#eadfd6}.sub{color:#cbbbb0}
+nav{padding:8px 0 10px;border:0}nav button,nav button[data-t].on{border:0}
+nav button{background:#352d29;color:#eadfd6;font-size:15px}nav button[data-t].on{background:#ff5a2a;color:#1d0b03}
+.blk{background:var(--sf);border:1px solid var(--ln);margin:18px 0}
+.blk>header{background:none;border-bottom:1px solid var(--ln);padding:14px 16px}
+.blk>header i{background:var(--tint);color:var(--ac)}
+.blk>header h2{color:var(--hd);font-size:19px}.blk>header small{color:var(--mu);font-size:14px}
+.blk>.bd{padding:16px}
+.card,.blk .card,.names div,.steps div{background:var(--in);border-color:var(--ln);color:var(--tx)}
+.card small,.blk .time small,.names small,.hint,.steps div{color:var(--mu);font-size:14px}
+.steps b{color:var(--ac)}.names small b{color:var(--hd)}
+.blk .time b,.team{color:var(--ac)}.time div div{color:var(--hd);font-weight:600}.time div,.time small{line-height:1.45}.time small{display:block}
+.venue b,.artist h3,.song b{color:var(--hd)}.venue img{filter:var(--lg)}
+.blk input,.blk .search input{background:var(--in);border-color:var(--ln);color:var(--hd);font-size:16px}
+.blk input::placeholder{color:var(--mu);opacity:.8}.blk label{font-weight:600;color:var(--hd)}
+.blk label.chk{background:none;border:1px solid var(--ln);font-weight:400;color:var(--tx)}
+.blk code{background:var(--tint);color:var(--hd)}
+.blk .guide{background:none;border:1px solid var(--ln)}.blk .guide summary,.blk a.link{color:var(--ac)}
+.pick{background:none;border:0;padding:0;margin:26px 0 0}.pick p{color:var(--mu);font-size:14px}
+.tiles button{background:var(--sf);border-color:var(--ln)}.tiles button b{color:var(--hd)}.tiles button small{color:var(--mu);font-size:13px;line-height:1.4}
+.tiles button[data-p].on{background:var(--tint);border-color:#ff5a2a;box-shadow:none}
+
+.ticket .main p,.ticket .main .meta{font-size:14px;color:#f0e4da}.ticket .stub span{font-size:12px;color:#f0e4da}.ticket .price{color:#ff7a4d}
+.ticket .stub:before,.ticket .stub:after{background:var(--sf)}
+
+
+.artist .noimg{background:var(--in);border:1px solid var(--ln);color:var(--mu)}.song{border-color:var(--ln)}.tag{background:var(--ln)}.tag.ok,.tag.got,.tag.bad{color:#fff}.tag.ok{background:#1f6f43}.tag.got{background:#80590c}.tag.bad{background:#9b2c2c}
+.gallery figcaption{color:#fff}
+.blk,.blk .card,.blk label.chk,.blk .guide{color:var(--tx)}.blk>.bd>label:not(.chk){color:var(--hd)}
+.blk{border:0}.blk input,.blk .search input{color:#fff1e5}.blk input::placeholder{color:#a8988d;opacity:1}
+.blk label.chk,.blk .guide{background:var(--in)}.guide div{color:var(--tx)}.guide div b{color:var(--hd)}
+.tiles button[data-p].on{background:#ff5a2a;border-color:#ff5a2a}.tiles button.on b{color:#1d0b03}.tiles button.on small{color:#3d1607}
+.hero{margin-bottom:-1px;padding-bottom:7px}.sub{margin-bottom:0}
+.btn.ghost{background:var(--sf);color:var(--ac)}
+
+/* ---- 5 mục, mỗi ô 1 thông tin ---- */
+.blk{--r:255 90 42;--t:var(--ac)}.hint{margin-top:12px}.rows+.hint{margin-bottom:0}
+nav{gap:6px}nav button{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;padding:9px 1px 8px;font-size:12.5px;line-height:1.2;border-radius:12px}nav{gap:5px}
+nav button i{font-style:normal;font-size:21px;line-height:1.2}
+.blk{margin:16px 0;border-radius:18px}.blk>header{padding:16px 18px;gap:12px}.blk>header i{width:42px;height:42px;font-size:22px;border-radius:12px}
+.blk>header h2{font-size:22px}.blk>header small{font-size:14.5px;line-height:1.4;margin-top:2px}.blk>.bd{padding:18px}
+.blk.pane:not(.on){display:none}
+.tiles{margin-top:16px}.tiles button{flex-direction:row;align-items:center;gap:10px;padding:13px 12px;min-height:58px}.tiles button i{font-size:22px}.tiles button b{font-size:15.5px;line-height:1.25}
+.tiles button[hidden]{display:none}.tiles button.wide{grid-column:1/-1;justify-content:center}
+.rows{list-style:none;margin:0;padding:0;counter-reset:n;display:grid;gap:10px}
+.rows li{--in:#1d1816;--ln:#40352f;--tx:#e6dad0;--hd:#fff1e5;--mu:#c0b0a5;--ac:#ff9468;--tint:#3d2a21;counter-increment:n;display:flex;align-items:center;gap:14px;padding:14px;border-radius:12px;background:var(--in);color:var(--hd);font-size:16px;line-height:1.45}
+.rows li:before{content:counter(n);flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#ff5a2a;color:#1d0b03;font-weight:800}
+.lead{margin:0;font-size:17px;line-height:1.65}.lead b{color:var(--hd)}.warn{margin:14px 0 0;color:var(--ac);font-weight:700;font-size:16px}
+.kv{margin:0;display:grid;gap:10px}.kv dt{font-size:14px;color:var(--mu)}.kv dd{margin:-8px 0 4px;font-size:17px;font-weight:600;color:var(--hd);line-height:1.45}
+.bye{text-align:center;color:var(--mu);margin:22px 0 8px}
+.time{padding-bottom:22px}.time b{font-size:16.5px;flex:none;width:122px;min-width:0}.time div div{font-size:17px}.time small{font-size:14.5px}
+.ticket .main{padding:20px 18px}.ticket h3{font-size:22px;letter-spacing:.5px;white-space:nowrap;margin:6px 0 10px}.ticket .main .meta{font-size:16px;line-height:1.5}.ticket .price{font-size:32px}.ticket .stub span{font-size:13px}
+.buy{font-size:19px;padding:17px;margin-bottom:0}.blk .btn{display:block;text-align:center;text-decoration:none;box-sizing:border-box}
+.blk label{font-size:16px}.sheet{margin:0;background:#fff}
+#notice:empty{display:none}#notice{margin-top:14px}
+@media(min-width:600px){nav button{font-size:15px}.ticket h3{font-size:30px}}
+.blk{border:1px solid #3a3838}.sheet{background:#fff}
+/* ---- Chữ và biểu tượng trên nền cam: chữ trắng đậm, biểu tượng nằm trong ô trắng ---- */
+:root{--or:#d63f0c}
+nav button[data-t].on,.tiles button[data-p].on,.btn,.buy,.blk .search button,.rows li:before,#fab{background:var(--or);color:#fff}
+.tiles button[data-p].on{border-color:var(--or)}.tiles button.on b{color:#fff}nav button.on,.tiles button.on b,.btn,.blk .search button{font-weight:800}
+.buy{display:flex;align-items:center;justify-content:center;gap:12px;box-shadow:none}
+nav button i{width:32px;height:32px;display:grid;place-items:center;border-radius:9px;font-size:19px;line-height:1}
+.tiles button i{flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:10px;font-size:20px;line-height:1;background:#332e2c}
+nav button.on i,.tiles button.on i,.buy i{background:#fff;color:#1d0b03}.buy i{font-style:normal;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:20px;line-height:1}
+/* ---- Ảnh mẫu trong form ---- */
+.mau{margin:0 0 16px;background:#151313;border:1px solid #434040;border-radius:14px;overflow:hidden}.mau img{display:block;width:100%;height:auto;background:#fff}
+.mau figcaption{padding:13px 14px;font-size:15px;line-height:1.55;color:#dcd7d3}.mau figcaption>b{display:block;font-size:17px;color:#fff;margin-bottom:4px}.mau li b{color:#fff}
+.mau ol{margin:10px 0 0;padding-left:20px}.mau li{margin:5px 0}.mau li::marker{color:#ff9468;font-weight:800}
+.blk .bd>label:not(.chk){display:block}.blk label.chk{display:flex}.mau code{white-space:nowrap}.btn{font-size:17px}#list .btn{margin-top:14px}
+/* ---- Chữ đen trên nền cam ---- */
+:root{--or:#ff5a2a}
+nav button[data-t].on,.tiles button[data-p].on b,.btn,.buy,.blk .search button,.rows li:before,#fab{color:#0d0705;font-weight:800}
 </style></head><body><main>
-<div class="brand"><img id="lgVcl" alt="VCL Studios"><span>×</span><img id="lgJm" alt="JM Crew"></div>
+<div class="hero"><div class="brand"><img id="lgVcl" alt="VCL Studios"><span>×</span><img id="lgJm" alt="JM Crew"></div>
 <h1 id="title">UNDERFIRE II</h1>
-<p class="sub" id="sub"></p>
-<nav><button class="on" data-t="info">Thông tin</button><button data-t="send">Nộp beat & poster</button><button data-t="list">Line-up</button></nav>
+<p class="sub" id="sub"></p></div>
+<nav><button class="on" data-t="ve"><i>🎟</i>Mua vé</button><button data-t="info"><i>ℹ️</i>Thông tin</button><button data-t="send"><i>🎵</i>Nộp beat, poster</button><button data-t="list"><i>📋</i>Line-up</button><button data-t="rules"><i>⚠️</i>Quy định BTC</button></nav>
+<div id="notice"></div>
 
-<section id="info" class="on">
-  <div id="notice"></div>
-  <div id="ticketBox"></div>
-  <div class="pick"><p>Bạn muốn xem gì?</p>
-    <div class="tiles">
-      <button class="on" data-p="show"><i>🎤</i><b>Thông tin Show</b><small>Lịch, địa điểm, vé, ảnh quán</small></button>
-      <button data-p="artist"><i>🎧</i><b>Thông tin nghệ sĩ</b><small>Tra cứu bài, tổ đội, poster</small></button>
-    </div>
-    <button type="button" class="rulesBtn" id="rulesBtn"><i>⚠️</i><span><b>Lưu ý &amp; quy định của BTC</b><small>Bấm để xem: quy định chung, quyền lợi nghệ sĩ, thông tin vé</small></span></button>
-  </div>
+<section id="ve" class="on">
+  <div class="blk c-ve" id="ticketBlk"><div class="bd" id="ticketBox"></div></div>
+  <div class="blk c-ve" id="stepsBlk"><header><i>🧾</i><div><h2>Cách mua vé</h2><small>3 bước trên Google Form</small></div></header><div class="bd"><ol class="rows"><li>Điền tên và email</li><li>Chuyển khoản hoặc quét mã QR</li><li>Gửi ảnh hoá đơn</li></ol><p class="hint">Cần đăng nhập Gmail để tải ảnh hoá đơn lên form.</p></div></div>
+  <div class="blk c-ve" id="introBlk"><header><i>🔥</i><div><h2>Về show diễn</h2></div></header><div class="bd"><p class="lead" id="intro"></p></div></div>
+</section>
 
-  <div class="pane on" id="show">
-    <h2>Lịch trình</h2><div id="timeline"></div>
-    <h2>Địa điểm</h2><div class="card" id="venue"></div>
-    <h2>Lưu ý</h2><div class="grid" id="facts"></div>
-    <h2>Không gian quán</h2>
-    <div class="gallery" id="gallery"></div><p class="hint" style="text-align:center">← Vuốt ngang để xem thêm ảnh →</p>
+<section id="info">
+  <div class="tiles" id="menu">
+    <button class="on" data-p="pLich"><i>🕖</i><b>Lịch trình</b></button>
+    <button data-p="pDia"><i>📍</i><b>Địa điểm</b></button>
+    <button data-p="pAnh"><i>📸</i><b>Không gian quán</b></button>
+    <button data-p="pNs"><i>🔎</i><b>Tra cứu nghệ sĩ</b></button>
+    <button data-p="pEkip" id="mEkip"><i>🎛</i><b>Ekip</b></button>
+    <button data-p="factsBlk" id="mFacts"><i>💬</i><b>Thông tin thêm</b></button>
   </div>
-
-  <div class="pane" id="artist">
-    <h2>Tra cứu nghệ sĩ</h2>
-    <form class="search" id="sf"><input id="q" placeholder="Gõ nghệ danh..." autocomplete="off"><button>Tìm</button></form>
-    <p class="hint">Kiểm tra BTC đã nhận bài và poster của bạn chưa.</p>
-    <div id="result"></div>
-    <h2>Ekip</h2><div id="ekip"></div>
-  </div>
+  <div class="blk pane on" id="pLich"><header><i>🕖</i><div><h2>Lịch trình</h2></div></header><div class="bd"><div id="timeline"></div></div></div>
+  <div class="blk pane" id="pDia"><header><i>📍</i><div><h2>Địa điểm</h2></div></header><div class="bd"><div id="venue"></div></div></div>
+  <div class="blk pane" id="pAnh"><header><i>📸</i><div><h2>Không gian quán</h2><small>Vuốt ngang để xem thêm ảnh</small></div></header><div class="bd"><div class="gallery" id="gallery"></div></div></div>
+  <div class="blk pane" id="pNs"><header><i>🔎</i><div><h2>Tra cứu nghệ sĩ</h2><small>Kiểm tra BTC đã nhận bài và poster của bạn chưa</small></div></header><div class="bd"><form class="search" id="sf"><input id="q" aria-label="Nghệ danh" placeholder="Gõ nghệ danh..." autocomplete="off"><button>Tìm</button></form><div id="result"></div></div></div>
+  <div class="blk pane" id="pEkip"><header><i>🎛</i><div><h2>Ekip</h2><small>DJ, Art và đội ngũ sản xuất</small></div></header><div class="bd"><div id="ekip"></div></div></div>
+  <div class="blk pane" id="factsBlk"><header><i>💬</i><div><h2>Thông tin thêm</h2></div></header><div class="bd"><div class="grid" id="facts"></div></div></div>
 </section>
 
 <section id="send"><form id="f">
-<div class="card hot"><small>Cách nộp</small>
-<div>Gom <b>beat + ảnh poster</b> vào 1 thư mục Google Drive, bật chia sẻ công khai, rồi dán link vào ô cuối form. Hệ thống lấy <b>tên nghệ sĩ từ tên file</b> và tự copy file về.
-
-🎵 Beat: đặt tên <code>Tên bài - Tên Artist</code> (ví dụ <code>Underfire - Mùa Đông.wav</code>)
-🖼 Poster: ảnh cá nhân (JPG/PNG), tên file là <code>Tên Artist</code> (ví dụ <code>Mùa Đông.jpg</code>)
-👥 Một thư mục có thể chứa nhiều nghệ sĩ của cùng tổ đội.
-⚠️ File không ghi tên Artist sẽ được tính cho <b>người gửi</b>. Nộp hộ nhiều người thì nhớ ghi tên từng người.</div></div>
-<label>Tổ đội *</label><input name="doi" id="doi" required placeholder="Tên crew / team (nếu có)">
-<label class="chk"><input type="checkbox" id="solo"> Mình diễn solo, không thuộc tổ đội nào</label>
-<label>Người gửi (đội trưởng hoặc nghệ sĩ) *</label><input name="nguoigui" required>
-<label>SĐT / Zalo *</label><input name="lienhe" required>
-<div class="card" id="linkCard"><b>Link thư mục chứa beat và ảnh</b> <small>(Bao gồm tên bài và tên Artist), đã bật "Bất kỳ ai có đường liên kết"</small>
-<input id="link" type="url" required placeholder="https://drive.google.com/...">
-<details class="guide"><summary>❓ Cách mở link công khai (bấm để xem)</summary>
-<div><b>📱 Trên điện thoại (app Google Drive)</b>
-1. Mở thư mục chứa beat + ảnh, bấm dấu <b>⋯</b> (ba chấm) → <b>Chia sẻ</b>.
-2. Ở mục <b>Quyền truy cập chung</b>, đổi <b>"Bị hạn chế"</b> thành <b>"Bất kỳ ai có đường liên kết"</b>.
-3. Quyền để <b>"Người xem"</b> (Viewer), không cần cho chỉnh sửa.
-4. Bấm <b>Sao chép đường liên kết</b> → dán vào ô trên.
-
-<b>💻 Trên máy tính</b>
-Chuột phải thư mục → <b>Chia sẻ</b> → <b>Quyền truy cập chung</b> → <b>Bất kỳ ai có đường liên kết</b> → <b>Người xem</b> → <b>Sao chép đường liên kết</b>.
-
-<b>✅ Kiểm tra:</b> mở link bằng tab ẩn danh, mở được không cần đăng nhập là chuẩn.
-<b>🔒 An tâm:</b> BTC chỉ copy file về rồi bạn có thể tắt chia sẻ lại. Không cho quyền chỉnh sửa nên không ai sửa/xoá được file của bạn.</div></details></div>
-<button class="btn" id="btn">Gửi</button><div id="msg"></div></form></section>
+<div class="blk"><header><i>1</i><div><h2>Chuẩn bị file và gửi link</h2><small>Gom beat và ảnh vào thư mục Google Drive</small></div></header><div class="bd">
+  <figure class="mau"><img src="mau-1.webp" width="960" height="624" alt="Ảnh mẫu: mỗi nghệ sĩ có một thư mục riêng đặt theo tên">
+    <figcaption><b>Mỗi nghệ sĩ 1 thư mục, đặt theo tên Artist</b>Nộp cho cả tổ đội thì gom các thư mục này vào 1 thư mục chung. Nộp một mình thì chỉ cần thư mục của bạn.</figcaption></figure>
+  <figure class="mau"><img src="mau-2.webp" width="1100" height="437" alt="Ảnh mẫu: trong thư mục có các file beat và một ảnh">
+    <figcaption><b>Bên trong: beat và 1 ảnh cá nhân làm poster</b>Đặt tên beat theo mẫu:<br><code>Tên bài - Tên Artist</code>
+    <ol><li>Bấm <b>⋯</b> ở thư mục, chọn <b>Chia sẻ</b></li><li>Ở mục <b>Quyền truy cập chung</b>, chọn <b>Bất kỳ ai có đường liên kết</b></li><li>Bấm <b>Sao chép đường liên kết</b> rồi dán vào ô dưới</li></ol></figcaption></figure>
+  <label for="link">Link thư mục chứa beat và ảnh *</label><input id="link" type="url" required placeholder="https://drive.google.com/...">
+</div></div>
+<div class="blk"><header><i>2</i><div><h2>Thông tin người gửi</h2></div></header><div class="bd"><label for="doi">Tổ đội *</label><input name="doi" id="doi" required placeholder="Tên crew / team">
+<label class="chk"><input type="checkbox" id="solo"> Solo</label>
+<label for="ng">Người gửi *</label><input name="nguoigui" id="ng" required>
+<label for="lh">SĐT / Zalo *</label><input name="lienhe" id="lh" required>
+</div></div>
+<button class="btn" id="btn">Gửi bài</button><div id="msg"></div></form></section>
 
 <section id="list">
-  <a class="btn ghost" id="openSheet" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none">📋 Mở bảng tổng hợp ở tab mới</a>
-  <iframe class="sheet" id="sheet" title="Bảng tổng hợp line-up"></iframe>
+  <div class="blk"><header><i>📁</i><div><h2>Drive tổng hợp</h2><small>Dành cho DJ và designer</small></div></header><div class="bd"><p class="lead">Toàn bộ beat và poster nghệ sĩ gửi về đều tự gom vào đây.</p>
+  <a class="btn" id="openDrive" target="_blank" rel="noopener">Mở Drive tổng hợp ↗</a>
+  <p class="hint">Chỉ người được BTC cấp quyền mới xem được.</p></div></div>
+  <div class="blk"><header><i>📋</i><div><h2>Line-up</h2><small>Bài, beat và poster BTC đã nhận</small></div></header><div class="bd"><iframe class="sheet" id="sheet" title="Bảng tổng hợp line-up"></iframe>
+  <a class="btn" id="openSheet" target="_blank" rel="noopener">Mở bảng ở tab mới ↗</a></div></div>
+</section>
+
+<section id="rules">
+  <div class="blk"><header><i>⚠️</i><div><h2>Quy định chung</h2><small>Áp dụng cho cả nghệ sĩ và khách</small></div></header><div class="bd"><ol class="rows"><li>Không sử dụng các chất kích thích dưới mọi trường hợp.</li><li>Không quá chén trước và sau khi diễn, đây là một sân chơi văn minh.</li><li>Không bắt ép, cổ xuý các hành vi bạo lực hay trêu đùa quá giới hạn.</li><li>Show có yếu tố người nước ngoài nên mọi người càng cần lưu ý.</li></ol><p class="warn">Trường hợp vi phạm, BTC sẽ nhờ các cơ quan có thẩm quyền can thiệp.</p></div></div>
+  <div class="blk"><header><i>🎤</i><div><h2>Quyền lợi nghệ sĩ</h2></div></header><div class="bd"><p class="lead">Mỗi nghệ sĩ được <b>miễn phí vé vào cửa</b> cho bản thân và <b>1 khách mời</b>.</p></div></div>
+  <div class="blk"><header><i>🎟</i><div><h2>Vé dành cho khách</h2></div></header><div class="bd"><dl class="kv"><dt>Giá vé</dt><dd>150.000đ/vé, gồm 1 nước/mix tự chọn tại quầy</dd><dt>Mở bán</dt><dd>Từ 30/12/2026</dd><dt>Đóng bán</dt><dd>16:00 ngày 21/01/2027</dd></dl></div></div>
+  <div class="blk"><header><i>🕕</i><div><h2>Khung giờ và địa điểm</h2></div></header><div class="bd"><dl class="kv"><dt>Khung giờ</dt><dd>18:00 – 23:00</dd><dt>Địa điểm</dt><dd>Valhalla Restobar, 27 ngõ 52 Tô Ngọc Vân, Tây Hồ, Hà Nội</dd></dl></div></div>
+  <p class="bye">Mong mọi người sẽ cháy hết mình và cùng nhau tạo nên những kỷ niệm vui vẻ 🔥</p>
 </section>
 </main>
-<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle">
-  <div class="box"><button type="button" class="x" id="mclose" aria-label="Đóng">✕</button>
-    <h3 id="mtitle">Lưu ý &amp; quy định của BTC</h3>
-    <small style="color:#b9a79e">UNDERFIRE II · VCL Studios × JM Crew</small>
-    <h4>Quy định chung (nghệ sĩ &amp; khách)</h4>
-    <ul>
-      <li>Không sử dụng các chất kích thích dưới mọi trường hợp.</li>
-      <li>Không quá chén trước và sau khi diễn, đây là một sân chơi văn minh.</li>
-      <li>Không bắt ép, cổ xuý các hành vi bạo lực hay trêu đùa quá giới hạn.</li>
-      <li>Show có yếu tố người nước ngoài nên mọi người càng cần lưu ý.</li>
-      <li>Trường hợp vi phạm, BTC sẽ nhờ các cơ quan có thẩm quyền can thiệp.</li>
-    </ul>
-    <h4>Quyền lợi nghệ sĩ</h4>
-    <div class="perk">🎤 Mỗi nghệ sĩ được <b>miễn phí vé vào cửa</b> cho bản thân và <b>1 khách mời</b>.</div>
-    <h4>Vé dành cho khách</h4>
-    <div class="perk">🎟 <b>150.000đ/vé</b>, bao gồm 1 nước/mix tự chọn tại quầy.<br>📅 Mở bán từ <b>30/12/2026</b>, đóng cổng bán lúc <b>16:00 ngày 21/01/2027</b>.</div>
-    <h4>Khung giờ &amp; địa điểm</h4>
-    <div class="perk">🕕 Timeline chung: <b>18:00 – 23:00</b><br>📍 Valhalla Restobar, 27 ngõ 52 Tô Ngọc Vân, Tây Hồ, Hà Nội</div>
-    <p style="margin:16px 0 0;color:#d3b9ab">Mong mọi người sẽ cháy hết mình và cùng nhau tạo nên những kỷ niệm vui vẻ 🔥</p>
-  </div>
-</div>
 <a id="fab" target="_blank" rel="noopener">🎟 Mua vé</a>
 <script>
 // Ảnh nằm trong thư mục Drive "WEB (ảnh công khai cho web)"
-const IMG = id => 'https://lh3.googleusercontent.com/d/' + id + '=w1400';
+const IMG = (id, w = 900) => 'https://lh3.googleusercontent.com/d/' + id + '=w' + w;
 const LOGO = { vcl: '1W82tC_KiYl_pYaakiEsndz0dz7-0HvDP', jm: '15u9iu9wdlsar6l0tpBmqbRdaTdNkaBlF', valhalla: '1KdqQuS342_Qmd46VmNVkf9YgxBqefjml' };
 const PHOTOS = [
   ['Sân khấu chính', '1aGKRnkD_4B6UmTXwKfwl9KrmdfOLCdWf'], ['Quầy bar & sân khấu', '1BUHAWdcAOcRUfUso_hqUnQKUPNOCvwGG'],
@@ -195,28 +266,22 @@ async function call(fn, ...a) {
   if (!j.ok) throw new Error(j.error);
   return j.result;
 }
-let sheetId = '';
+let sheetId = '', driveId = '1KlX8Pi0aWtLwWB-V3OeTmm38T7_TIx_h';
 
-$('lgVcl').src = IMG(LOGO.vcl); $('lgJm').src = IMG(LOGO.jm);
+$('lgVcl').src = IMG(LOGO.vcl, 240); $('lgJm').src = IMG(LOGO.jm, 240);
 PHOTOS.forEach(([cap, id]) => { const f = el('figure'), i = el('img'); i.src = IMG(id); i.alt = cap; i.loading = 'lazy'; f.append(i, el('figcaption', cap)); $('gallery').append(f); });
 
 const tabs = (sel, attr, onShow) => document.querySelectorAll(sel).forEach(b => b.onclick = () => {
   document.querySelectorAll(sel).forEach(x => { x.classList.remove('on'); $(x.dataset[attr]).classList.remove('on'); });
   b.classList.add('on'); $(b.dataset[attr]).classList.add('on'); if (onShow) onShow(b.dataset[attr]);
 });
-tabs('nav button', 't', t => { if (t === 'list') openSheet(); });
+tabs('nav button', 't', t => { if (t === 'list') openSheet(); scrollTo(0, 0); });
 tabs('.tiles button', 'p');
-
-// Popup lưu ý
-const modal = $('modal'), shut = () => { modal.classList.remove('on'); document.body.style.overflow = ''; };
-$('rulesBtn').onclick = () => { modal.classList.add('on'); document.body.style.overflow = 'hidden'; modal.querySelector('.box').scrollTop = 0; };
-$('mclose').onclick = shut;
-modal.onclick = e => { if (e.target === modal) shut(); };
-document.addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
 
 function openSheet() {
   if (!sheetId) return;
   const u = 'https://docs.google.com/spreadsheets/d/' + sheetId;
+  $('openDrive').href = 'https://drive.google.com/drive/folders/' + driveId;
   $('openSheet').href = u + '/edit?usp=sharing';
   if (!$('sheet').src) $('sheet').src = u + '/preview';
 }
@@ -227,11 +292,13 @@ function cardsFor(box, I, keys) {
     if (I[k].length > 40) c.classList.add('full');
     return c;
   }));
-  if (!box.children.length) box.append(el('div', 'Sẽ cập nhật', 'card full'));
+  const no = !box.children.length;
+  $('mFacts').hidden = no; $('mEkip').classList.toggle('wide', no);
+  if (no && $('factsBlk').classList.contains('on')) document.querySelector('.tiles button').click();
 }
 
 function render(d) {
-  const I = d.info; sheetId = d.sheetId || '';
+  const I = d.info; sheetId = d.sheetId || ''; driveId = d.driveId || driveId;
   $('title').textContent = I['Tên show'] || 'UNDERFIRE II';
   $('sub').textContent = [I['Ngày diễn'], I['Địa điểm']].filter(Boolean).join(' · ');
   $('notice').replaceChildren();
@@ -245,7 +312,7 @@ function render(d) {
   ].filter(r => r[0]).map(([t, a, b]) => { const r = el('div', '', 'time'), x = el('div'); x.append(el('div', a), el('small', b)); r.append(el('b', t.split(' (')[0]), x); return r; }));
 
   const v = $('venue'); v.replaceChildren();
-  const top = el('div', '', 'venue'), lg = el('img'); lg.src = IMG(LOGO.valhalla); lg.alt = 'Valhalla';
+  const top = el('div', '', 'venue'), lg = el('img'); lg.src = IMG(LOGO.valhalla, 200); lg.alt = 'Valhalla';
   const txt = el('div'); txt.append(el('b', I['Địa điểm'] || 'Valhalla'), el('div', I['Địa chỉ'] || 'Sẽ cập nhật'));
   if (I['Ngày diễn']) txt.append(el('small', I['Ngày diễn']));
   top.append(lg, txt); v.append(top);
@@ -274,25 +341,24 @@ function render(d) {
 function renderTicket(I) {
   const box = $('ticketBox'); box.replaceChildren();
   const url = I['Link mua vé'];
-  if (!/^https:\/\//.test(url || '')) return;
+  $('stepsBlk').hidden = !/^https:\/\//.test(url || '');
+  $('intro').textContent = I['Giới thiệu show'] || ''; $('introBlk').hidden = !I['Giới thiệu show'];
+  if (!/^https:\/\//.test(url || '')) { box.append(el('p', 'Link mua vé sẽ cập nhật sớm.', 'lead')); fabOn = false; fabUpdate(); return; }
   const imgId = (String(I['Ảnh vé (ID ảnh Drive, trống = ảnh sân khấu)'] || '').match(/[-\w]{25,}/) || [PHOTOS[0][1]])[0];
-  const t = el('div', '', 'ticket'); t.style.backgroundImage = 'url(' + IMG(imgId) + ')';
+  const t = el('div', '', 'ticket'), bg = el('img', '', 'bg'); bg.alt = ''; bg.onload = () => bg.classList.add('ok2'); bg.src = IMG(imgId); t.append(bg);
   const inn = el('div', '', 'in'), main = el('div', '', 'main'), stub = el('div', '', 'stub');
   main.append(el('small', 'VÉ VÀO CỬA'), el('h3', I['Tên show'] || 'UNDERFIRE II'),
-    el('div', [I['Ngày diễn'], I['Giờ diễn']].filter(Boolean).join(' · '), 'meta'),
+    el('div', I['Ngày diễn'] || '', 'meta'), el('div', I['Giờ diễn'] || '', 'meta'),
     el('div', I['Địa điểm'] || '', 'meta'));
-  if (I['Giới thiệu show']) main.append(el('p', I['Giới thiệu show']));
   stub.append(el('div', (I['Giá vé'] || '').replace('.000đ', 'K').replace('.000', 'K'), 'price'), el('span', I['Vé bao gồm'] || ''));
   inn.append(main, stub); t.append(inn);
-  const a = el('a', '🎟 Mua vé ngay →', 'buy'); a.href = url; a.target = '_blank'; a.rel = 'noopener';
-  const steps = el('div', '', 'steps');
-  [['1', 'Điền tên & email'], ['2', 'Chuyển khoản / quét QR'], ['3', 'Gửi ảnh hoá đơn']].forEach(([n, x]) => { const d = el('div', x); d.prepend(el('b', n)); steps.append(d); });
-  box.append(t, a, steps, el('p', 'Cần đăng nhập Gmail để tải ảnh hoá đơn lên form.', 'hint'));
+  const a = el('a', '', 'buy'); a.append(el('i', '🎟'), 'Mua vé ngay →'); a.href = url; a.target = '_blank'; a.rel = 'noopener';
+  box.append(t, a);
   $('fab').href = url; $('fab').textContent = '🎟 Mua vé ' + (I['Giá vé'] || '').replace('.000đ', 'K');
   fabOn = true; fabUpdate();
 }
 let fabOn = false;
-const fabUpdate = () => $('fab').classList.toggle('on', fabOn && !$('send').classList.contains('on') && !$('list').classList.contains('on'));
+const fabUpdate = () => $('fab').classList.toggle('on', fabOn && ['info', 'rules'].some(x => $(x).classList.contains('on')));
 document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', fabUpdate));
 
 // Tra cứu nghệ sĩ
@@ -333,15 +399,26 @@ $('f').onsubmit = async e => {
   btn.disabled = true; btn.textContent = 'Đang nhận file, chờ chút... đừng tắt trang';
   try {
     const t = await call('submitDrive', meta, link);
-    msg.append(el('div', '✓ Đã nhận: ' + t, 'v'), el('div', 'Xong! Tra cứu tên ở mục Thông tin nghệ sĩ để kiểm tra. Bạn có thể tắt chia sẻ link Drive nếu muốn.', 'v'));
+    msg.append(el('div', '✓ Đã nhận: ' + t, 'v'), el('div', 'Xong! Vào Thông tin, bấm Tra cứu nghệ sĩ để kiểm tra. Bạn có thể tắt chia sẻ link Drive nếu muốn.', 'v'));
     $('link').value = '';
   } catch (err) { msg.append(el('div', '✗ ' + err.message, 'x')); }
-  btn.disabled = false; btn.textContent = 'Gửi';
+  btn.disabled = false; btn.textContent = 'Gửi bài';
 };
 
-const DEMO = { info: { 'Tên show': 'UNDERFIRE II', 'Ngày diễn': 'Thứ Năm, 21/01/2027', 'Soundcheck': '17:30 – 19:00', 'Giờ diễn': '19:30 – 23:00',
-  'Địa điểm': 'Valhalla Restobar', 'Địa chỉ': '27 ngõ 52 Tô Ngọc Vân, Tây Hồ, Hà Nội', 'Giá vé': '150.000đ', 'Vé bao gồm': 'Vé vào cửa + 1 nước/mix tự chọn tại quầy', 'Link mua vé': 'https://docs.google.com/forms/d/e/1FAIpQLSe8PPiZ6erL6VnlOhd6w-TzNJz7o6t4LEJXjdjyhceiBlDiWA/viewform', 'Giới thiệu show': 'Show Rap Hip Hop Underground mang tới những ngọn lửa rực nóng của riêng từng nghệ sĩ.', 'Giờ nghệ sĩ có mặt': '17:15 (trước soundcheck)', 'Thông báo': '(Bản xem thử, dữ liệu mẫu)' },
-  ekip: [{ vai: 'DJ', ten: 'DJ (tên)', link: 'https://instagram.com', ghichu: '' }] };
-if (live) call('getData').then(render).catch(err => $('notice').replaceChildren(el('div', 'Lỗi tải dữ liệu: ' + err.message, 'card hot')));
-else render(DEMO);
+// Bản lưu sẵn để trang hiện ngay, không phải chờ máy chủ. Sheet "Quản lý" vẫn là bản chuẩn: tải ngầm rồi tự cập nhật nếu khác.
+const SNAP = { info: { 'Tên show': 'UNDERFIRE II', 'Ngày diễn': 'Thứ Năm, 21/01/2027', 'Soundcheck': '17:30 – 19:00', 'Giờ diễn': '19:30 – 23:00',
+  'Địa điểm': 'Valhalla Restobar', 'Địa chỉ': '27 ngõ 52 Tô Ngọc Vân, Tây Hồ, Hà Nội', 'Giờ nghệ sĩ có mặt': '17:15 (trước soundcheck)',
+  'Giá vé': '150.000đ', 'Vé bao gồm': 'Vé vào cửa + 1 nước/mix tự chọn tại quầy',
+  'Link mua vé': 'https://docs.google.com/forms/d/e/1FAIpQLSe8PPiZ6erL6VnlOhd6w-TzNJz7o6t4LEJXjdjyhceiBlDiWA/viewform',
+  'Giới thiệu show': 'Show Rap Hip Hop Underground mang tới những ngọn lửa rực nóng của riêng từng nghệ sĩ. Dành cho những ai yêu nghệ thuật nói chung và dòng nhạc Rap nói riêng. Chúng tôi đợi bạn!' },
+  ekip: [], sheetId: '1D7JSLb1heKJtqD13c5Z_7EVrDYLyswIsViVa5AkrjyE' };
+let shown = '';
+const show = d => { const s = JSON.stringify(d, (k, v) => v && typeof v === 'object' && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort()) : v); if (s !== shown) { shown = s; render(d); } };
+let saved = null;
+try { saved = JSON.parse(localStorage.getItem('uf2')); } catch (e) {}
+show(saved && saved.info ? saved : SNAP);
+if (live) call('getData').then(d => { show(d); try { localStorage.setItem('uf2', JSON.stringify(d)); } catch (e) {} }).catch(() => {});
+// Mở thẳng 1 mục bằng link, ví dụ thêm #send vào cuối link để vào ngay phần nộp bài
+const jump = document.querySelector('nav button[data-t="' + location.hash.slice(1).replace(/[^a-z]/g, '') + '"]');
+if (jump) jump.click();
 </script></body></html>
