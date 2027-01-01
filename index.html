@@ -62,6 +62,7 @@ a.link{color:#ff5a2a;font-weight:600;text-decoration:none;display:inline-block;m
 .gallery figcaption{position:absolute;left:8px;bottom:8px;background:#000a;padding:2px 10px;border-radius:99px;font-size:13px}
 .blk[hidden]{display:none}
 .hint{color:#b9a79e;font-size:13px;margin:4px 0}
+.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 2px}.tiers div{background:#2a2a2a;border-radius:12px;padding:10px 4px;text-align:center}.tiers small{display:block;color:#b9a79e;font-size:12px}.tiers b{display:block;font-size:18px;margin-top:2px}
 .crew{display:flex;justify-content:space-between;gap:10px;align-items:center}
 .search{display:flex;gap:8px}.search input{flex:1}.search button{padding:0 18px;border:0;border-radius:8px;background:#ff5a2a;color:#160a05;font-weight:700;cursor:pointer}
 .artist{display:flex;gap:12px}.artist img{width:110px;height:146px;object-fit:cover;border-radius:8px;flex:none;background:#2a1f1b}
@@ -234,7 +235,7 @@ nav button[data-t].on,.tiles button[data-p].on b,.btn,.buy,.blk .search button,.
 <section id="rules">
   <div class="blk"><header><i>⚠️</i><div><h2>Quy định chung</h2><small>Áp dụng cho cả nghệ sĩ và khách</small></div></header><div class="bd"><ol class="rows"><li>Không sử dụng các chất kích thích dưới mọi trường hợp.</li><li>Không quá chén trước và sau khi diễn, đây là một sân chơi văn minh.</li><li>Không bắt ép, cổ xuý các hành vi bạo lực hay trêu đùa quá giới hạn.</li><li>Show có yếu tố người nước ngoài nên mọi người càng cần lưu ý.</li></ol><p class="warn">Trường hợp vi phạm, BTC sẽ nhờ các cơ quan có thẩm quyền can thiệp.</p></div></div>
   <div class="blk"><header><i>🎤</i><div><h2>Quyền lợi nghệ sĩ</h2></div></header><div class="bd"><p class="lead">Mỗi nghệ sĩ được <b>miễn phí vé vào cửa</b> cho bản thân và <b>1 khách mời</b>.</p></div></div>
-  <div class="blk"><header><i>🎟</i><div><h2>Vé dành cho khách</h2></div></header><div class="bd"><dl class="kv"><dt>Giá vé</dt><dd>150.000đ/vé, gồm 1 nước/mix tự chọn tại quầy</dd><dt>Mở bán</dt><dd>Từ 30/12/2026</dd><dt>Đóng bán</dt><dd>16:00 ngày 21/01/2027</dd></dl></div></div>
+  <div class="blk"><header><i>🎟</i><div><h2>Vé dành cho khách</h2></div></header><div class="bd"><dl class="kv"><dt>Giá vé</dt><dd>150.000đ/người · Nhóm 2 người 140.000đ/vé · 3 người 130.000đ/vé · 4+ người 120.000đ/vé. Vé gồm 1 nước/mix tự chọn tại quầy</dd><dt>Mở bán</dt><dd>Từ 30/12/2026</dd><dt>Đóng bán</dt><dd>16:00 ngày 21/01/2027</dd></dl></div></div>
   <div class="blk"><header><i>🕕</i><div><h2>Khung giờ và địa điểm</h2></div></header><div class="bd"><dl class="kv"><dt>Khung giờ</dt><dd>18:00 – 23:00</dd><dt>Địa điểm</dt><dd>Valhalla Restobar, 27 ngõ 52 Tô Ngọc Vân, Tây Hồ, Hà Nội</dd></dl></div></div>
   <p class="bye">Mong mọi người sẽ cháy hết mình và cùng nhau tạo nên những kỷ niệm vui vẻ 🔥</p>
 </section>
@@ -354,7 +355,9 @@ function renderTicket(I) {
   stub.append(el('div', (I['Giá vé'] || '').replace('.000đ', 'K').replace('.000', 'K'), 'price'), el('span', I['Vé bao gồm'] || ''));
   inn.append(main, stub); t.append(inn);
   const a = el('a', '', 'buy'); a.append(el('i', '🎟'), 'Mua vé ngay →'); a.href = url; a.target = '_blank'; a.rel = 'noopener';
-  box.append(t, a);
+  const tg = el('div', '', 'tiers');
+  [['1 người', '150K'], ['Nhóm 2', '140K/vé'], ['Nhóm 3', '130K/vé'], ['Nhóm 4+', '120K/vé']].forEach(x => { const c = el('div'); c.append(el('small', x[0]), el('b', x[1])); tg.append(c); });
+  box.append(t, tg, a);
   $('fab').href = url; $('fab').textContent = '🎟 Mua vé ' + (I['Giá vé'] || '').replace('.000đ', 'K');
   fabOn = true; fabUpdate();
 }
